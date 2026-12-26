@@ -1,0 +1,492 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Inovasi &amp; Status HKI — Portal Pusat Inovasi &amp; HKI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="82b963b2af6e8db2===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy-ink': '#0F172A',
+        'navy-primary': '#1E3A8A',
+        'accent-blue': '#2563EB',
+        'surface-white': '#FFFFFF',
+        'surface-subtle': '#F8FAFC',
+        'border-hairline': '#E2E8F0',
+        'light-primary': '#1E3A8A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DCE1FF',
+        'light-on-primary-container': '#00164E',
+        'light-secondary': '#2563EB',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DBE1FF',
+        'light-on-secondary-container': '#00174B',
+        'light-tertiary': '#4B1C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDBCB',
+        'light-on-tertiary-container': '#341100',
+        'light-error': '#BF0715',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000B',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8FAFC',
+        'light-surface-container': '#F1F5F9',
+        'light-surface-container-high': '#E2E8F0',
+        'light-surface-container-highest': '#CBD5E1',
+        'light-on-surface': '#0F172A',
+        'light-surface-variant': '#F1F5F9',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'light-inverse-surface': '#0F172A',
+        'light-inverse-on-surface': '#F8FAFC',
+        'light-inverse-primary': '#B6C4FF',
+        'light-terdaftar': '#006D30',
+        'light-on-terdaftar': '#FFFFFF',
+        'light-terdaftar-container': '#DCFCE7',
+        'light-on-terdaftar-container': '#00210A',
+        'light-proses': '#9B4500',
+        'light-on-proses': '#FFFFFF',
+        'light-proses-container': '#FEF3C7',
+        'light-on-proses-container': '#331200',
+        'light-diajukan': '#2151DA',
+        'light-on-diajukan': '#FFFFFF',
+        'light-diajukan-container': '#DBEAFE',
+        'light-on-diajukan-container': '#001551',
+        'dark-primary': '#B6C4FF',
+        'dark-on-primary': '#05297A',
+        'dark-primary-container': '#1E3A8A',
+        'dark-on-primary-container': '#DCE1FF',
+        'dark-secondary': '#B4C5FF',
+        'dark-on-secondary': '#002A78',
+        'dark-secondary-container': '#0053DB',
+        'dark-on-secondary-container': '#EFF0FF',
+        'dark-tertiary': '#FFB691',
+        'dark-on-tertiary': '#552000',
+        'dark-tertiary-container': '#6E2C00',
+        'dark-on-tertiary-container': '#FFDBCB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000B',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#031427',
+        'dark-on-background': '#E2E8F0',
+        'dark-surface': '#0B1C30',
+        'dark-surface-dim': '#031427',
+        'dark-surface-bright': '#2A3A4F',
+        'dark-surface-container-lowest': '#031427',
+        'dark-surface-container-low': '#0B1C30',
+        'dark-surface-container': '#102034',
+        'dark-surface-container-high': '#1B2B3F',
+        'dark-surface-container-highest': '#26364A',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-variant': '#1E293B',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#94A3B8',
+        'dark-outline-variant': '#334155',
+        'dark-inverse-surface': '#F1F5F9',
+        'dark-inverse-on-surface': '#0F172A',
+        'dark-inverse-primary': '#1E3A8A',
+        'dark-terdaftar': '#79DB8D',
+        'dark-on-terdaftar': '#003916',
+        'dark-terdaftar-container': '#005323',
+        'dark-on-terdaftar-container': '#C5FFCA',
+        'dark-proses': '#FFB68E',
+        'dark-on-proses': '#532200',
+        'dark-proses-container': '#763300',
+        'dark-on-proses-container': '#FFDBCA',
+        'dark-diajukan': '#B7C4FF',
+        'dark-on-diajukan': '#002682',
+        'dark-diajukan-container': '#0039B5',
+        'dark-on-diajukan-container': '#DCE1FF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body min-h-screen flex flex-col">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between gap-6">
+      <a href="#beranda" class="flex items-center gap-3 shrink-0">
+        <span class="w-10 h-10 rounded bg-light-primary text-light-on-primary inline-flex items-center justify-center">
+          <span class="material-symbols-outlined" style="font-size: 22px;" aria-hidden="true">hub</span>
+        </span>
+        <div class="flex flex-col">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Pusat Inovasi &amp; HKI</span>
+          <span data-design-text-token="body-sm" class="text-body-sm text-light-on-surface-variant">Universitas Nusantara</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navigasi utama" class="hidden lg:flex items-center gap-8">
+        <a href="#beranda" data-design-text-token="label-lg" class="text-label-lg font-label text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change py-1">Beranda</a>
+        <a href="#profil" data-design-text-token="label-lg" class="text-label-lg font-label text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change py-1">Profil</a>
+        <a href="#katalog" data-design-text-token="label-lg" class="text-label-lg font-label text-light-primary border-b-2 border-light-secondary py-1">Katalog Inovasi</a>
+        <a href="#berita" data-design-text-token="label-lg" class="text-label-lg font-label text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change py-1">Berita</a>
+        <a href="#fasilitas" data-design-text-token="label-lg" class="text-label-lg font-label text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change py-1">Fasilitas</a>
+      </nav>
+
+      <button data-component-id="button-with-icon-login" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-light-primary text-light-on-primary hover:bg-light-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary transition-colors duration-state-change ease-state-change shrink-0">
+        <span class="material-symbols-outlined" style="font-size: 18px;" aria-hidden="true">admin_panel_settings</span>
+        <span data-design-text-token="label-lg" class="text-label-lg font-label">Login Admin</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-6 py-10 flex flex-col gap-8">
+    <!-- Page Header & Breadcrumb -->
+    <div class="flex flex-col gap-3">
+      <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-body-sm text-light-on-surface-variant">
+        <a href="#beranda" class="hover:text-light-primary">Beranda</a>
+        <span class="material-symbols-outlined" style="font-size: 16px;" aria-hidden="true">chevron_right</span>
+        <span class="text-light-on-surface font-semibold">Katalog Inovasi &amp; Status HKI</span>
+      </nav>
+      <div class="flex items-end justify-between gap-4">
+        <div class="flex flex-col gap-1">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Katalog Inovasi &amp; Status HKI</h1>
+          <p data-design-text-token="body-md" class="text-body-md text-light-on-surface-variant">Telusuri karya inovasi kampus berdasarkan jenis kekayaan intelektual dan status pendaftaran DJKI.</p>
+        </div>
+        <span id="catalog-count" data-design-text-token="label-md" class="text-label-md font-label text-light-on-surface-variant tabular-nums">Menampilkan 6 inovasi</span>
+      </div>
+    </div>
+
+    <!-- Search & Filter Bar -->
+    <section aria-label="Pencarian dan filter katalog" class="bg-light-surface border border-light-outline-variant rounded-md p-5">
+      <div class="grid grid-cols-12 gap-4 items-end">
+        <div class="col-span-6 flex flex-col gap-1.5">
+          <label for="search-input" data-design-text-token="label-md" class="text-label-md font-label text-light-on-surface">Cari Inovasi</label>
+          <div class="relative">
+            <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-light-outline" style="font-size: 20px;" aria-hidden="true">search</span>
+            <input id="search-input" type="search" placeholder="Cari judul inovasi, nama inventor, atau nomor registrasi..." class="w-full pl-10 pr-4 py-2.5 rounded border border-light-outline-variant bg-light-surface text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-secondary focus:ring-1 focus:ring-light-secondary">
+          </div>
+        </div>
+
+        <div class="col-span-3 flex flex-col gap-1.5">
+          <label for="filter-jenis" data-design-text-token="label-md" class="text-label-md font-label text-light-on-surface">Jenis HKI</label>
+          <select id="filter-jenis" class="w-full py-2.5 px-3 rounded border border-light-outline-variant bg-light-surface text-body-md text-light-on-surface focus:border-light-secondary focus:ring-1 focus:ring-light-secondary">
+            <option value="Semua">Semua Jenis HKI</option>
+            <option value="Paten">Paten</option>
+            <option value="Hak Cipta">Hak Cipta</option>
+            <option value="Desain Industri">Desain Industri</option>
+            <option value="Merek">Merek</option>
+          </select>
+        </div>
+
+        <div class="col-span-3 flex flex-col gap-1.5">
+          <label for="filter-status" data-design-text-token="label-md" class="text-label-md font-label text-light-on-surface">Status HKI</label>
+          <select id="filter-status" class="w-full py-2.5 px-3 rounded border border-light-outline-variant bg-light-surface text-body-md text-light-on-surface focus:border-light-secondary focus:ring-1 focus:ring-light-secondary">
+            <option value="Semua">Semua Status</option>
+            <option value="Terdaftar">Terdaftar</option>
+            <option value="Proses">Proses</option>
+            <option value="Diajukan">Diajukan</option>
+            <option value="Ditolak">Ditolak</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <!-- Grid 3 Kolom Katalog Inovasi -->
+    <section id="catalog-grid" class="grid grid-cols-3 gap-6 items-stretch">
+      <!-- Item 1 -->
+      <article data-jenis="Paten" data-status="Terdaftar" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-item bg-light-surface border border-light-outline-variant rounded-md overflow-hidden flex flex-col h-full">
+        <div class="aspect-[16/9] w-full bg-light-surface-container border-b border-light-outline-variant overflow-hidden">
+          <img src="../assets/iot-kualitas-air.jpg" alt="Sistem Monitoring Kualitas Air Tambak IoT" class="w-full h-full object-cover" data-stitch-original-src="d0029754fb1bfbd4===../../images/inno_water_iot.jpg">
+        </div>
+        <div class="p-5 flex flex-col flex-1 gap-3">
+          <div class="flex items-center justify-between gap-2">
+            <span data-design-text-token="label-sm" class="inline-flex items-center px-2.5 py-0.5 rounded-sm bg-light-surface-container text-light-on-surface-variant text-label-sm font-label">Paten</span>
+            <span data-component-id="badge-status-terdaftar" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-light-terdaftar-container text-light-on-terdaftar-container">
+              <span class="w-1.5 h-1.5 rounded-full bg-light-terdaftar" aria-hidden="true"></span>
+              <span data-design-text-token="label-sm" class="text-label-sm font-label">Terdaftar</span>
+            </span>
+          </div>
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Sistem Monitoring Kualitas Air Tambak Berbasis Sensor IoT</h2>
+          <p data-design-text-token="body-sm" class="text-body-sm text-light-on-surface-variant">Dr. Budi Santoso, M.T. • Teknik Elektro</p>
+          <div class="mt-auto pt-3 border-t border-light-outline-variant flex items-center justify-between gap-3">
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant">PAT-2026-00412</span>
+            <button type="button" class="inline-flex items-center gap-1 px-3 py-1.5 rounded bg-light-secondary text-light-on-secondary hover:bg-light-primary text-label-md font-label transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Detail</span>
+              <span class="material-symbols-outlined" style="font-size: 16px;" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Item 2 -->
+      <article data-jenis="Hak Cipta" data-status="Proses" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-item bg-light-surface border border-light-outline-variant rounded-md overflow-hidden flex flex-col h-full">
+        <div class="aspect-[16/9] w-full bg-light-surface-container border-b border-light-outline-variant overflow-hidden">
+          <img src="../assets/deteksi-penyakit-padi.jpg" alt="Aplikasi Deteksi Dini Penyakit Daun Padi" class="w-full h-full object-cover" data-stitch-original-src="ec00c21d37c01205===../../images/inno_rice_ai.jpg">
+        </div>
+        <div class="p-5 flex flex-col flex-1 gap-3">
+          <div class="flex items-center justify-between gap-2">
+            <span data-design-text-token="label-sm" class="inline-flex items-center px-2.5 py-0.5 rounded-sm bg-light-surface-container text-light-on-surface-variant text-label-sm font-label">Hak Cipta</span>
+            <span data-component-id="badge-status-proses" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-light-proses-container text-light-on-proses-container">
+              <span class="w-1.5 h-1.5 rounded-full bg-light-proses" aria-hidden="true"></span>
+              <span data-design-text-token="label-sm" class="text-label-sm font-label">Proses</span>
+            </span>
+          </div>
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Aplikasi Deteksi Dini Penyakit Daun Padi Berbasis Visi Komputer</h2>
+          <p data-design-text-token="body-sm" class="text-body-sm text-light-on-surface-variant">Dr. Siti Aminah, M.Kom. • Teknik Informatika</p>
+          <div class="mt-auto pt-3 border-t border-light-outline-variant flex items-center justify-between gap-3">
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant">EC00202604819</span>
+            <button type="button" class="inline-flex items-center gap-1 px-3 py-1.5 rounded bg-light-secondary text-light-on-secondary hover:bg-light-primary text-label-md font-label transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Detail</span>
+              <span class="material-symbols-outlined" style="font-size: 16px;" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Item 3 -->
+      <article data-jenis="Desain Industri" data-status="Diajukan" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-item bg-light-surface border border-light-outline-variant rounded-md overflow-hidden flex flex-col h-full">
+        <div class="aspect-[16/9] w-full bg-light-surface-container border-b border-light-outline-variant overflow-hidden">
+          <img src="../assets/kemasan-serat-bambu.jpg" alt="Kemasan Pangan Biodegradable Serat Bambu" class="w-full h-full object-cover" data-stitch-original-src="407c3a325c1bfbb0===../../images/inno_bamboo_pack.jpg">
+        </div>
+        <div class="p-5 flex flex-col flex-1 gap-3">
+          <div class="flex items-center justify-between gap-2">
+            <span data-design-text-token="label-sm" class="inline-flex items-center px-2.5 py-0.5 rounded-sm bg-light-surface-container text-light-on-surface-variant text-label-sm font-label">Desain Industri</span>
+            <span data-component-id="badge-status-diajukan" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-light-diajukan-container text-light-on-diajukan-container">
+              <span class="w-1.5 h-1.5 rounded-full bg-light-diajukan" aria-hidden="true"></span>
+              <span data-design-text-token="label-sm" class="text-label-sm font-label">Diajukan</span>
+            </span>
+          </div>
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Kemasan Pangan Biodegradable Berbasis Serat Bambu</h2>
+          <p data-design-text-token="body-sm" class="text-body-sm text-light-on-surface-variant">Ir. Rina Kusuma, M.T. • Teknologi Pertanian</p>
+          <div class="mt-auto pt-3 border-t border-light-outline-variant flex items-center justify-between gap-3">
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant">DI-2026-00185</span>
+            <button type="button" class="inline-flex items-center gap-1 px-3 py-1.5 rounded bg-light-secondary text-light-on-secondary hover:bg-light-primary text-label-md font-label transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Detail</span>
+              <span class="material-symbols-outlined" style="font-size: 16px;" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Item 4 -->
+      <article data-jenis="Paten" data-status="Terdaftar" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-item bg-light-surface border border-light-outline-variant rounded-md overflow-hidden flex flex-col h-full">
+        <div class="aspect-[16/9] w-full bg-light-surface-container border-b border-light-outline-variant overflow-hidden">
+          <img src="../assets/pengering-tenaga-surya.jpg" alt="Pengering Hasil Pertanian Tenaga Surya Hibrida" class="w-full h-full object-cover" data-stitch-original-src="1799f438038d8ff2===../../images/inno_solar_dryer.jpg">
+        </div>
+        <div class="p-5 flex flex-col flex-1 gap-3">
+          <div class="flex items-center justify-between gap-2">
+            <span data-design-text-token="label-sm" class="inline-flex items-center px-2.5 py-0.5 rounded-sm bg-light-surface-container text-light-on-surface-variant text-label-sm font-label">Paten</span>
+            <span data-component-id="badge-status-terdaftar" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-light-terdaftar-container text-light-on-terdaftar-container">
+              <span class="w-1.5 h-1.5 rounded-full bg-light-terdaftar" aria-hidden="true"></span>
+              <span data-design-text-token="label-sm" class="text-label-sm font-label">Terdaftar</span>
+            </span>
+          </div>
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Pengering Hasil Pertanian Tenaga Surya Hibrida Otomatis</h2>
+          <p data-design-text-token="body-sm" class="text-body-sm text-light-on-surface-variant">Dr. Ahmad Fauzi, S.T., M.T. • Teknik Mesin</p>
+          <div class="mt-auto pt-3 border-t border-light-outline-variant flex items-center justify-between gap-3">
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant">PAT-2025-01944</span>
+            <button type="button" class="inline-flex items-center gap-1 px-3 py-1.5 rounded bg-light-secondary text-light-on-secondary hover:bg-light-primary text-label-md font-label transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Detail</span>
+              <span class="material-symbols-outlined" style="font-size: 16px;" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Item 5 -->
+      <article data-jenis="Merek" data-status="Ditolak" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-item bg-light-surface border border-light-outline-variant rounded-md overflow-hidden flex flex-col h-full">
+        <div class="aspect-[16/9] w-full bg-light-surface-container border-b border-light-outline-variant overflow-hidden">
+          <img src="../assets/kemasan-serat-bambu.jpg" alt="Merek Produk Pangan Fungsional NusantaraFit" class="w-full h-full object-cover" data-stitch-original-src="407c3a325c1bfbb0===../../images/inno_bamboo_pack.jpg">
+        </div>
+        <div class="p-5 flex flex-col flex-1 gap-3">
+          <div class="flex items-center justify-between gap-2">
+            <span data-design-text-token="label-sm" class="inline-flex items-center px-2.5 py-0.5 rounded-sm bg-light-surface-container text-light-on-surface-variant text-label-sm font-label">Merek</span>
+            <span data-component-id="badge-status-ditolak" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-light-error-container text-light-on-error-container">
+              <span class="w-1.5 h-1.5 rounded-full bg-light-error" aria-hidden="true"></span>
+              <span data-design-text-token="label-sm" class="text-label-sm font-label">Ditolak</span>
+            </span>
+          </div>
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Merek Produk Minuman Herbal Terstandar NusantaraFit</h2>
+          <p data-design-text-token="body-sm" class="text-body-sm text-light-on-surface-variant">apt. Dewi Lestari, M.Farm. • Farmasi</p>
+          <div class="mt-auto pt-3 border-t border-light-outline-variant flex items-center justify-between gap-3">
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant">MRK-2026-00073</span>
+            <button type="button" class="inline-flex items-center gap-1 px-3 py-1.5 rounded bg-light-secondary text-light-on-secondary hover:bg-light-primary text-label-md font-label transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Detail</span>
+              <span class="material-symbols-outlined" style="font-size: 16px;" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Item 6 -->
+      <article data-jenis="Hak Cipta" data-status="Terdaftar" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-item bg-light-surface border border-light-outline-variant rounded-md overflow-hidden flex flex-col h-full">
+        <div class="aspect-[16/9] w-full bg-light-surface-container border-b border-light-outline-variant overflow-hidden">
+          <img src="../assets/riset-lab-kampus.jpg" alt="Modul Simulasi Jaringan Mikrokontroler Laboratorium" class="w-full h-full object-cover" data-stitch-original-src="ba6554a1e5137f61===../../images/hero_innovation.jpg">
+        </div>
+        <div class="p-5 flex flex-col flex-1 gap-3">
+          <div class="flex items-center justify-between gap-2">
+            <span data-design-text-token="label-sm" class="inline-flex items-center px-2.5 py-0.5 rounded-sm bg-light-surface-container text-light-on-surface-variant text-label-sm font-label">Hak Cipta</span>
+            <span data-component-id="badge-status-terdaftar" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-light-terdaftar-container text-light-on-terdaftar-container">
+              <span class="w-1.5 h-1.5 rounded-full bg-light-terdaftar" aria-hidden="true"></span>
+              <span data-design-text-token="label-sm" class="text-label-sm font-label">Terdaftar</span>
+            </span>
+          </div>
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Perangkat Lunak Simulasi Jaringan Mikrokontroler Virtual</h2>
+          <p data-design-text-token="body-sm" class="text-body-sm text-light-on-surface-variant">Ir. Bagus Pratama, M.Cs. • Teknik Informatika</p>
+          <div class="mt-auto pt-3 border-t border-light-outline-variant flex items-center justify-between gap-3">
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant">EC00202601124</span>
+            <button type="button" class="inline-flex items-center gap-1 px-3 py-1.5 rounded bg-light-secondary text-light-on-secondary hover:bg-light-primary text-label-md font-label transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Detail</span>
+              <span class="material-symbols-outlined" style="font-size: 16px;" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Pagination -->
+    <nav aria-label="Navigasi halaman katalog" class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-light-outline-variant">
+      <span data-design-text-token="body-sm" class="text-body-sm text-light-on-surface-variant">Halaman 1 dari 8</span>
+      <div class="flex flex-wrap items-center gap-2">
+        <button type="button" disabled class="px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-label-md font-label text-light-outline cursor-not-allowed">Sebelumnya</button>
+        <button type="button" aria-current="page" class="w-9 h-9 rounded bg-light-primary text-light-on-primary text-label-md font-label tabular-nums">1</button>
+        <button type="button" class="w-9 h-9 rounded border border-light-outline-variant bg-light-surface text-light-on-surface hover:bg-light-surface-container-low text-label-md font-label tabular-nums">2</button>
+        <button type="button" class="w-9 h-9 rounded border border-light-outline-variant bg-light-surface text-light-on-surface hover:bg-light-surface-container-low text-label-md font-label tabular-nums">3</button>
+        <button type="button" class="px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-light-primary hover:bg-light-surface-container-low text-label-md font-label">Berikutnya</button>
+      </div>
+    </nav>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-light-inverse-surface text-light-inverse-on-surface border-t border-light-outline-variant mt-auto">
+    <div class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-12 gap-8">
+      <div class="col-span-5 flex flex-col gap-3">
+        <div class="flex items-center gap-3">
+          <span class="w-9 h-9 rounded bg-light-secondary text-light-on-secondary inline-flex items-center justify-center">
+            <span class="material-symbols-outlined" style="font-size: 20px;" aria-hidden="true">hub</span>
+          </span>
+          <span data-design-text-token="title-md" class="font-title text-title-md">Pusat Inovasi &amp; HKI</span>
+        </div>
+        <p data-design-text-token="body-md" class="text-body-md text-light-surface-container-highest max-w-sm">
+          Gedung Riset &amp; Inovasi Lantai 2, Jl. Pendidikan Raya No. 28, Kampus Terpadu Universitas Nusantara.
+        </p>
+      </div>
+      <div class="col-span-3 flex flex-col gap-2">
+        <h4 data-design-text-token="label-lg" class="text-label-lg font-label">Tautan Cepat</h4>
+        <a href="#beranda" data-design-text-token="body-md" class="text-body-md text-light-surface-container-highest hover:text-light-on-primary">Beranda</a>
+        <a href="#katalog" data-design-text-token="body-md" class="text-body-md text-light-surface-container-highest hover:text-light-on-primary">Katalog Inovasi</a>
+        <a href="#berita" data-design-text-token="body-md" class="text-body-md text-light-surface-container-highest hover:text-light-on-primary">Berita &amp; Pengumuman</a>
+        <a href="#fasilitas" data-design-text-token="body-md" class="text-body-md text-light-surface-container-highest hover:text-light-on-primary">Fasilitas Layanan</a>
+      </div>
+      <div class="col-span-4 flex flex-col gap-2">
+        <h4 data-design-text-token="label-lg" class="text-label-lg font-label">Kontak Resmi</h4>
+        <p data-design-text-token="body-md" class="text-body-md text-light-surface-container-highest">Email: hki@inovasi.univ-nusantara.ac.id</p>
+        <p data-design-text-token="body-md" class="text-body-md text-light-surface-container-highest">Telepon: (021) 555-0192 ext. 240</p>
+        <p data-design-text-token="body-sm" class="text-body-sm text-light-surface-container-highest mt-2">© 2026 Pusat Inovasi &amp; HKI Universitas Nusantara.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var searchInput = document.getElementById('search-input');
+      var filterJenis = document.getElementById('filter-jenis');
+      var filterStatus = document.getElementById('filter-status');
+      var items = document.querySelectorAll('.catalog-item');
+      var countEl = document.getElementById('catalog-count');
+
+      function applyFilters() {
+        var q = (searchInput.value || '').toLowerCase().trim();
+        var jenis = filterJenis.value;
+        var status = filterStatus.value;
+        var visible = 0;
+
+        items.forEach(function (item) {
+          var text = item.textContent.toLowerCase();
+          var matchQ = !q || text.indexOf(q) !== -1;
+          var matchJenis = jenis === 'Semua' || item.getAttribute('data-jenis') === jenis;
+          var matchStatus = status === 'Semua' || item.getAttribute('data-status') === status;
+          if (matchQ && matchJenis && matchStatus) {
+            item.classList.remove('hidden');
+            visible++;
+          } else {
+            item.classList.add('hidden');
+          }
+        });
+        countEl.textContent = 'Menampilkan ' + visible + ' inovasi';
+      }
+
+      searchInput.addEventListener('input', applyFilters);
+      filterJenis.addEventListener('change', applyFilters);
+      filterStatus.addEventListener('change', applyFilters);
+    })();
+  </script>
+
+
+</body></html>

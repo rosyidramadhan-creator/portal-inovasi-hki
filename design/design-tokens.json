@@ -1,0 +1,546 @@
+{
+  "name": "Portal Pusat Inovasi & HKI - Design System",
+  "stitchAsset": "assets/canvas_node_node_6276911180297691541",
+  "projectId": "9816710106650672702",
+  "source": "harness",
+  "version": 1,
+  "identity": {
+    "voice": "All interface copy is written in clear, formal yet accessible **Bahasa Indonesia** suited to a university research and HKI office.\n\n- **Tone of Voice:** Objective, supportive, and institutional—clear and encouraging for inventors without marketing hype or bureaucratic jargon.\n- **Capitalisation:** Use Title Case for primary navigation, page headers, and CTA buttons (*Jelajahi Katalog Inovasi*, *Ajukan Konsultasi HKI*, *Login Admin*), and Sentence case for descriptions, table cells, and helper text.\n- **Terminology:** Standardize core domain terms: *Inovasi*, *Inventor*, *Program Studi*, *Jenis HKI* (*Paten*, *Hak Cipta*, *Desain Industri*, *Merek*), *Status HKI* (*Terdaftar*, *Proses*, *Diajukan*, *Ditolak*), and *Nomor Permohonan / Sertifikat*.\n- **Button Labels:** Use specific verb-object phrases (*Lihat Detail*, *Tambah Inovasi*, *Simpan Perubahan*, *Hapus Data*) rather than generic labels like *OK* or *Kirim*.\n- **Empty & Error States:** Explain clearly what happened and offer a direct next step (e.g., *\"Tidak ada inovasi yang sesuai dengan filter. Reset filter untuk melihat seluruh katalog.\"*).\n- **Numbers & Dates:** Format dates in Indonesian long or medium style (`14 Mei 2026`) and use periods for thousand separators (`1.240 Inovasi`).",
+    "description": "**Portal Pusat Inovasi & HKI** is designed for a university's Innovation and Intellectual Property center. Its audience spans academic researchers, inventors, industry partners, students, and internal HKI administrators. The interface must feel trustworthy, authoritative, and effortless to scan—never cluttered or overly ornamental.\n\nThe visual direction follows a **Clean Institutional UI** approach: generous whitespace on crisp white (`#FFFFFF`) and cool slate (`#F8FAFC`) surfaces, anchored by deep academic navy (`#0F172A` and `#1E3A8A`) and a decisive bright blue action accent (`#2563EB`). Structural clarity relies on consistent 1px hairline borders, clear typographic hierarchy, and unmistakable color-coded HKI status badges across both public discovery pages (`1366px` desktop, `360px` mobile) and the internal Admin Dashboard.",
+    "statement": "Clean institutional design system for a university Innovation & Intellectual Property (HKI) portal, balancing academic authority with modern clarity across public catalogs and admin workflows.",
+    "name": "Portal Pusat Inovasi & HKI"
+  },
+  "tokens": {
+    "surface": {
+      "light": {
+        "surface": "#F1F5F9",
+        "onSurface": "#475569",
+        "outline": "#CBD5E1",
+        "foreground": "#0F172A",
+        "background": "#FFFFFF"
+      },
+      "dark": {
+        "outline": "#334155",
+        "foreground": "#F1F5F9",
+        "surface": "#102034",
+        "onSurface": "#CBD5E1",
+        "background": "#0B1C30"
+      }
+    },
+    "type": [
+      {
+        "letterSpacing": "0px",
+        "weight": 400,
+        "family": "Instrument Sans",
+        "lineHeight": "24px",
+        "name": "Body LG",
+        "size": "16px",
+        "id": "body-lg"
+      },
+      {
+        "name": "Body MD",
+        "letterSpacing": "0px",
+        "lineHeight": "20px",
+        "id": "body-md",
+        "weight": 400,
+        "family": "Instrument Sans",
+        "size": "14px"
+      },
+      {
+        "lineHeight": "16px",
+        "name": "Body SM",
+        "family": "Instrument Sans",
+        "id": "body-sm",
+        "letterSpacing": "0.1px",
+        "weight": 400,
+        "size": "12px"
+      },
+      {
+        "id": "display-lg",
+        "family": "Plus Jakarta Sans",
+        "letterSpacing": "-0.5px",
+        "name": "Display LG",
+        "size": "44px",
+        "lineHeight": "52px",
+        "weight": 700
+      },
+      {
+        "lineHeight": "40px",
+        "weight": 700,
+        "letterSpacing": "-0.25px",
+        "id": "headline-lg",
+        "size": "32px",
+        "family": "Plus Jakarta Sans",
+        "name": "Headline LG"
+      },
+      {
+        "size": "24px",
+        "id": "headline-md",
+        "name": "Headline MD",
+        "family": "Plus Jakarta Sans",
+        "weight": 600,
+        "letterSpacing": "-0.15px",
+        "lineHeight": "32px"
+      },
+      {
+        "name": "Label LG",
+        "letterSpacing": "0.1px",
+        "size": "14px",
+        "lineHeight": "20px",
+        "weight": 600,
+        "id": "label-lg",
+        "family": "Instrument Sans"
+      },
+      {
+        "weight": 600,
+        "size": "12px",
+        "lineHeight": "16px",
+        "name": "Label MD",
+        "id": "label-md",
+        "letterSpacing": "0.2px",
+        "family": "Instrument Sans"
+      },
+      {
+        "weight": 600,
+        "lineHeight": "14px",
+        "name": "Label SM",
+        "family": "Instrument Sans",
+        "letterSpacing": "0.3px",
+        "size": "12px",
+        "id": "label-sm"
+      },
+      {
+        "name": "Mono MD",
+        "size": "13px",
+        "weight": 500,
+        "letterSpacing": "0px",
+        "family": "Spline Sans Mono",
+        "id": "mono-md",
+        "lineHeight": "18px"
+      },
+      {
+        "family": "Plus Jakarta Sans",
+        "letterSpacing": "0px",
+        "size": "20px",
+        "id": "title-lg",
+        "name": "Title LG",
+        "weight": 600,
+        "lineHeight": "28px"
+      },
+      {
+        "lineHeight": "24px",
+        "name": "Title MD",
+        "size": "16px",
+        "letterSpacing": "0px",
+        "family": "Plus Jakarta Sans",
+        "id": "title-md",
+        "weight": 600
+      }
+    ],
+    "colors": [
+      {
+        "tones": [
+          "#F8FAFC",
+          "#031427"
+        ],
+        "role": "background",
+        "name": "Background",
+        "id": "background",
+        "foreground": "#E2E8F0",
+        "value": "#031427"
+      },
+      {
+        "foreground": "#002682",
+        "value": "#B7C4FF",
+        "id": "diajukan",
+        "name": "Diajukan",
+        "role": "diajukan",
+        "tones": [
+          "#2151DA",
+          "#B7C4FF"
+        ]
+      },
+      {
+        "id": "diajukan-container",
+        "name": "Diajukan Container",
+        "value": "#0039B5",
+        "tones": [
+          "#DBEAFE",
+          "#0039B5"
+        ],
+        "foreground": "#DCE1FF",
+        "role": "diajukan-container"
+      },
+      {
+        "tones": [
+          "#BF0715",
+          "#FFB4AB"
+        ],
+        "value": "#FFB4AB",
+        "role": "error",
+        "foreground": "#690005",
+        "id": "error",
+        "name": "Error"
+      },
+      {
+        "value": "#93000B",
+        "name": "Error Container",
+        "foreground": "#FFDAD6",
+        "id": "error-container",
+        "tones": [
+          "#FFDAD6",
+          "#93000B"
+        ],
+        "role": "error-container"
+      },
+      {
+        "tones": [
+          "#B6C4FF",
+          "#1E3A8A"
+        ],
+        "id": "inverse-primary",
+        "value": "#1E3A8A",
+        "name": "Inverse Primary",
+        "role": "inverse-primary"
+      },
+      {
+        "id": "inverse-surface",
+        "role": "inverse-surface",
+        "foreground": "#0F172A",
+        "name": "Inverse Surface",
+        "tones": [
+          "#0F172A",
+          "#F1F5F9"
+        ],
+        "value": "#F1F5F9"
+      },
+      {
+        "value": "#94A3B8",
+        "role": "outline",
+        "name": "Outline",
+        "id": "outline",
+        "tones": [
+          "#64748B",
+          "#94A3B8"
+        ]
+      },
+      {
+        "role": "outline-variant",
+        "value": "#334155",
+        "tones": [
+          "#CBD5E1",
+          "#334155"
+        ],
+        "name": "Outline Variant",
+        "id": "outline-variant"
+      },
+      {
+        "name": "Primary",
+        "id": "primary",
+        "foreground": "#05297A",
+        "value": "#B6C4FF",
+        "role": "primary",
+        "tones": [
+          "#1E3A8A",
+          "#B6C4FF"
+        ]
+      },
+      {
+        "value": "#1E3A8A",
+        "role": "primary-container",
+        "foreground": "#DCE1FF",
+        "name": "Primary Container",
+        "tones": [
+          "#DCE1FF",
+          "#1E3A8A"
+        ],
+        "id": "primary-container"
+      },
+      {
+        "id": "proses",
+        "value": "#FFB68E",
+        "tones": [
+          "#9B4500",
+          "#FFB68E"
+        ],
+        "name": "Proses",
+        "foreground": "#532200",
+        "role": "proses"
+      },
+      {
+        "role": "proses-container",
+        "foreground": "#FFDBCA",
+        "value": "#763300",
+        "id": "proses-container",
+        "name": "Proses Container",
+        "tones": [
+          "#FEF3C7",
+          "#763300"
+        ]
+      },
+      {
+        "value": "#B4C5FF",
+        "role": "secondary",
+        "name": "Secondary",
+        "tones": [
+          "#2563EB",
+          "#B4C5FF"
+        ],
+        "foreground": "#002A78",
+        "id": "secondary"
+      },
+      {
+        "foreground": "#EFF0FF",
+        "name": "Secondary Container",
+        "tones": [
+          "#DBE1FF",
+          "#0053DB"
+        ],
+        "id": "secondary-container",
+        "role": "secondary-container",
+        "value": "#0053DB"
+      },
+      {
+        "tones": [
+          "#FFFFFF",
+          "#0B1C30"
+        ],
+        "foreground": "#F1F5F9",
+        "name": "Surface",
+        "role": "surface",
+        "id": "surface",
+        "value": "#0B1C30"
+      },
+      {
+        "id": "surface-bright",
+        "value": "#2A3A4F",
+        "name": "Surface Bright",
+        "tones": [
+          "#FFFFFF",
+          "#2A3A4F"
+        ],
+        "role": "surface-bright"
+      },
+      {
+        "name": "Surface Container",
+        "role": "surface-container",
+        "tones": [
+          "#F1F5F9",
+          "#102034"
+        ],
+        "value": "#102034",
+        "id": "surface-container"
+      },
+      {
+        "name": "Surface Container High",
+        "value": "#1B2B3F",
+        "tones": [
+          "#E2E8F0",
+          "#1B2B3F"
+        ],
+        "id": "surface-container-high",
+        "role": "surface-container-high"
+      },
+      {
+        "name": "Surface Container Highest",
+        "value": "#26364A",
+        "tones": [
+          "#CBD5E1",
+          "#26364A"
+        ],
+        "id": "surface-container-highest",
+        "role": "surface-container-highest"
+      },
+      {
+        "id": "surface-container-low",
+        "role": "surface-container-low",
+        "tones": [
+          "#F8FAFC",
+          "#0B1C30"
+        ],
+        "value": "#0B1C30",
+        "name": "Surface Container Low"
+      },
+      {
+        "tones": [
+          "#FFFFFF",
+          "#031427"
+        ],
+        "id": "surface-container-lowest",
+        "role": "surface-container-lowest",
+        "value": "#031427",
+        "name": "Surface Container Lowest"
+      },
+      {
+        "tones": [
+          "#E2E8F0",
+          "#031427"
+        ],
+        "role": "surface-dim",
+        "name": "Surface Dim",
+        "id": "surface-dim",
+        "value": "#031427"
+      },
+      {
+        "tones": [
+          "#F1F5F9",
+          "#1E293B"
+        ],
+        "foreground": "#CBD5E1",
+        "name": "Surface Variant",
+        "value": "#1E293B",
+        "id": "surface-variant",
+        "role": "surface-variant"
+      },
+      {
+        "foreground": "#003916",
+        "value": "#79DB8D",
+        "name": "Terdaftar",
+        "id": "terdaftar",
+        "tones": [
+          "#006D30",
+          "#79DB8D"
+        ],
+        "role": "terdaftar"
+      },
+      {
+        "name": "Terdaftar Container",
+        "foreground": "#C5FFCA",
+        "id": "terdaftar-container",
+        "role": "terdaftar-container",
+        "tones": [
+          "#DCFCE7",
+          "#005323"
+        ],
+        "value": "#005323"
+      },
+      {
+        "value": "#FFB691",
+        "role": "tertiary",
+        "id": "tertiary",
+        "name": "Tertiary",
+        "foreground": "#552000",
+        "tones": [
+          "#4B1C00",
+          "#FFB691"
+        ]
+      },
+      {
+        "name": "Tertiary Container",
+        "value": "#6E2C00",
+        "tones": [
+          "#FFDBCB",
+          "#6E2C00"
+        ],
+        "foreground": "#FFDBCB",
+        "role": "tertiary-container",
+        "id": "tertiary-container"
+      },
+      {
+        "role": "accent-blue",
+        "name": "Accent Blue",
+        "value": "#2563EB",
+        "id": "accent-blue"
+      },
+      {
+        "role": "border-hairline",
+        "value": "#E2E8F0",
+        "name": "Border Hairline",
+        "id": "border-hairline"
+      },
+      {
+        "role": "navy-ink",
+        "value": "#0F172A",
+        "name": "Navy Ink",
+        "id": "navy-ink"
+      },
+      {
+        "role": "navy-primary",
+        "id": "navy-primary",
+        "value": "#1E3A8A",
+        "name": "Navy Primary"
+      },
+      {
+        "value": "#F8FAFC",
+        "id": "surface-subtle",
+        "role": "surface-subtle",
+        "name": "Surface Subtle"
+      },
+      {
+        "role": "surface-white",
+        "id": "surface-white",
+        "value": "#FFFFFF",
+        "name": "Surface White"
+      }
+    ],
+    "spacing": [
+      {
+        "value": "24px",
+        "id": "gutter-lg",
+        "name": "gutter-lg"
+      },
+      {
+        "name": "gutter-md",
+        "id": "gutter-md",
+        "value": "16px"
+      },
+      {
+        "value": "8px",
+        "name": "gutter-sm",
+        "id": "gutter-sm"
+      },
+      {
+        "value": "32px",
+        "id": "gutter-xl",
+        "name": "gutter-xl"
+      },
+      {
+        "value": "4px",
+        "name": "gutter-xs",
+        "id": "gutter-xs"
+      },
+      {
+        "name": "page-margin",
+        "value": "24px",
+        "id": "page-margin"
+      },
+      {
+        "name": "section",
+        "id": "section",
+        "value": "56px"
+      }
+    ],
+    "radius": [
+      {
+        "id": "DEFAULT",
+        "value": "8px",
+        "name": "DEFAULT"
+      },
+      {
+        "id": "full",
+        "value": "9999px",
+        "name": "full"
+      },
+      {
+        "value": "16px",
+        "id": "lg",
+        "name": "lg"
+      },
+      {
+        "name": "md",
+        "value": "12px",
+        "id": "md"
+      },
+      {
+        "id": "sm",
+        "value": "6px",
+        "name": "sm"
+      },
+      {
+        "id": "xl",
+        "value": "24px",
+        "name": "xl"
+      }
+    ]
+  }
+}
