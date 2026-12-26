@@ -1,7 +1,7 @@
 @php
     $footerLinks = [
         ['label' => 'Beranda', 'href' => url('/#beranda')],
-        ['label' => 'Katalog Inovasi', 'href' => Route::has('katalog') ? route('katalog') : url('/#katalog')],
+        ['label' => 'Katalog Inovasi', 'href' => route('katalog')],
         ['label' => 'Berita & Pengumuman', 'href' => url('/#berita')],
         ['label' => 'Fasilitas Layanan', 'href' => url('/#fasilitas')],
     ];

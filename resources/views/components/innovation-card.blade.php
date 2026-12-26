@@ -1,9 +1,7 @@
 @props(['innovation'])
 
 @php
-    $detailUrl = Route::has('inovasi.show')
-        ? route('inovasi.show', $innovation->slug)
-        : url('/#katalog');
+    $detailUrl = route('inovasi.show', $innovation->slug);
 @endphp
 
 <article class="bg-light-surface border border-light-outline-variant hover:border-light-secondary transition-colors duration-state-change rounded-md overflow-hidden flex flex-col h-full">

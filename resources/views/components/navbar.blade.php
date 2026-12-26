@@ -2,7 +2,7 @@
     $navItems = [
         ['key' => 'beranda', 'label' => 'Beranda', 'href' => url('/#beranda')],
         ['key' => 'profil', 'label' => 'Profil', 'href' => url('/#profil')],
-        ['key' => 'katalog', 'label' => 'Katalog Inovasi', 'href' => Route::has('katalog') ? route('katalog') : url('/#katalog')],
+        ['key' => 'katalog', 'label' => 'Katalog Inovasi', 'href' => route('katalog')],
         ['key' => 'berita', 'label' => 'Berita', 'href' => url('/#berita')],
         ['key' => 'fasilitas', 'label' => 'Fasilitas', 'href' => url('/#fasilitas')],
     ];

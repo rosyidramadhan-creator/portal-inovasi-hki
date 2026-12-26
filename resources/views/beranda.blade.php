@@ -15,7 +15,7 @@
                     <span class="hidden lg:inline text-body-lg">Pusat Inovasi dan HKI memfasilitasi pendaftaran Paten, Hak Cipta, Desain Industri, dan Merek bagi dosen serta mahasiswa untuk mempercepat hilirisasi karya ke mitra industri.</span>
                 </p>
                 <div class="flex flex-col lg:flex-row lg:flex-wrap items-stretch lg:items-center gap-3 lg:gap-4 lg:pt-2">
-                    <a href="{{ Route::has('katalog') ? route('katalog') : url('/#katalog') }}"
+                    <a href="{{ route('katalog') }}"
                        class="w-full lg:w-auto inline-flex items-center justify-center gap-2 px-4 lg:px-5 py-3 rounded bg-light-secondary text-light-on-secondary hover:bg-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary transition-colors duration-state-change ease-state-change whitespace-nowrap text-label-lg font-label">
                         <span>Jelajahi Katalog Inovasi</span>
                         <span class="material-symbols-outlined" style="font-size: 18px;" aria-hidden="true">arrow_forward</span>
@@ -162,7 +162,7 @@
                 <p class="lg:hidden text-body-sm text-light-on-surface-variant">Karya riset kampus beserta status perlindungan HKI.</p>
                 <p class="hidden lg:block text-body-md text-light-on-surface-variant">Karya inovasi terpilih dari sivitas akademika beserta status perlindungan HKI terkini.</p>
             </div>
-            <a href="{{ Route::has('katalog') ? route('katalog') : url('/#katalog') }}"
+            <a href="{{ route('katalog') }}"
                class="hidden lg:inline-flex items-center gap-2 px-4 py-2.5 rounded bg-light-surface text-light-primary border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change shrink-0">
                 <span class="text-label-lg font-label">Lihat Semua Inovasi</span>
                 <span class="material-symbols-outlined" style="font-size: 18px;" aria-hidden="true">arrow_forward</span>
@@ -181,7 +181,7 @@
             </div>
         @endif
 
-        <a href="{{ Route::has('katalog') ? route('katalog') : url('/#katalog') }}"
+        <a href="{{ route('katalog') }}"
            class="lg:hidden w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-light-surface text-light-primary border border-light-outline-variant text-label-lg font-label">
             <span>Lihat Semua Inovasi</span>
             <span class="material-symbols-outlined" style="font-size: 18px;" aria-hidden="true">arrow_forward</span>
