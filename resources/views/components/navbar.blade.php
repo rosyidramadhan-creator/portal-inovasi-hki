@@ -6,7 +6,8 @@
         ['key' => 'berita', 'label' => 'Berita', 'href' => url('/#berita')],
         ['key' => 'fasilitas', 'label' => 'Fasilitas', 'href' => url('/#fasilitas')],
     ];
-    $loginUrl = Route::has('login') ? route('login') : '#';
+    $adminUrl = auth()->check() ? route('admin.innovations.index') : (Route::has('login') ? route('login') : '#');
+    $adminLabel = auth()->check() ? 'Dashboard Admin' : 'Login Admin';
 @endphp
 
 <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant" x-data="{ open: false }">
@@ -31,10 +32,10 @@
             @endforeach
         </nav>
 
-        <a href="{{ $loginUrl }}"
+        <a href="{{ $adminUrl }}"
            class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-light-primary text-light-on-primary hover:bg-light-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary transition-colors duration-state-change ease-state-change shrink-0">
             <span class="material-symbols-outlined" style="font-size: 18px;" aria-hidden="true">admin_panel_settings</span>
-            <span class="text-label-lg font-label">Login Admin</span>
+            <span class="text-label-lg font-label">{{ $adminLabel }}</span>
         </a>
     </div>
 
@@ -74,10 +75,10 @@
             </a>
         @endforeach
         <div class="pt-2 border-t border-light-outline-variant mt-1">
-            <a href="{{ $loginUrl }}"
+            <a href="{{ $adminUrl }}"
                class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-light-primary text-light-on-primary text-label-lg font-label">
                 <span class="material-symbols-outlined" style="font-size: 18px;" aria-hidden="true">admin_panel_settings</span>
-                <span>Login Admin</span>
+                <span>{{ $adminLabel }}</span>
             </a>
         </div>
     </nav>

@@ -14,7 +14,7 @@
     $pages = range($start, $end);
 @endphp
 
-<nav aria-label="Navigasi halaman katalog" class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-light-outline-variant">
+<nav aria-label="Navigasi halaman" class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-light-outline-variant">
     <span class="text-body-sm text-light-on-surface-variant tabular-nums">
         <span class="lg:hidden">{{ $current }} / {{ $last }}</span>
         <span class="hidden lg:inline">Halaman {{ $current }} dari {{ $last }} · {{ $paginator->total() }} inovasi</span>
